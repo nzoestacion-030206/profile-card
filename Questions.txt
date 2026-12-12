@@ -1,0 +1,8 @@
+Q1. Why does React Native use View and Text instead of div and p?
+React Native does not run in a web browser; it runs directly on mobile devices (iOS/Android). Therefore, it cannot use HTML tags. Instead, it uses native UI components. A <View> translates directly to a native container (like UIView on iOS), and <Text> translates to a native text label. This ensures the app runs smoothly and looks exactly like a native mobile app.
+
+Q2. Why do we use StyleSheet.create() instead of plain JavaScript objects?
+StyleSheet.create() is a performance optimization. When you use plain JavaScript objects, the styles are sent over the React Native bridge to the native side on every single render. StyleSheet.create() creates the styles once, assigns them an ID, and sends only the ID over the bridge. It also helps with code organization and catches styling errors.
+
+Q3. What is the default flexDirection in React Native, and how is it different from the web?
+In React Native, the default flexDirection is column. On the web, the default is row. This means that in React Native, elements will automatically stack vertically (top to bottom) unless you specifically change the flexDirection to row.
